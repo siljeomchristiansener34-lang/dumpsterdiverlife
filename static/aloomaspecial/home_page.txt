@@ -1,0 +1,172 @@
+    <br><br><br><br>
+
+<div id="faq-section" class="faq-section-wrapper">
+
+  <style>
+    /* ============== Scoped FAQ styles ============== */
+    .faq-section-wrapper {
+      padding: 40px 20px;
+      background: linear-gradient(135deg, #fff4de 0%, #1a651a 50%, #ffffff 100%);
+      border-radius: 16px;
+      color: #e0e0e0;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+      margin: 0 15px;
+    }
+
+    .faq-section-wrapper .faq-title {
+      text-align: center;
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: antiquewhite;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+      margin-bottom: 2.5rem;
+    }
+
+    .faq-section-wrapper .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: start;
+    }
+
+    .faq-section-wrapper .faq-content {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .faq-section-wrapper .faq-item {
+      background: rgba(255,255,255,0.92);
+      color: #222;
+      padding: 1.6rem 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.15);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .faq-section-wrapper .faq-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.18);
+    }
+
+    .faq-section-wrapper .faq-question {
+      margin: 0 0 0.9rem 0;
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: #0d47a1;
+      line-height: 1.35;
+    }
+
+    .faq-section-wrapper .faq-answer {
+      font-size: 1.05rem;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    /* Make the image side sticky/fixed on scroll */
+    .faq-section-wrapper .faq-image-side {
+      position: sticky;
+      top: 20px; /* Adjust this value if you have a fixed navbar/header (e.g., 80px or 100px) */
+      align-self: start; /* Keeps it aligned to the top of the grid row */
+      height: fit-content; /* Prevents stretching */
+    }
+
+    .faq-section-wrapper .faq-image-side img {
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+      box-shadow: 0 16px 38px rgba(0,0,0,0.25);
+      object-fit: cover;
+    }
+
+    /* Mobile: Disable sticky behavior and revert to normal flow */
+    @media (max-width: 992px) {
+      .faq-section-wrapper .faq-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .faq-section-wrapper .faq-title {
+        font-size: 2.1rem;
+      }
+
+      .faq-section-wrapper .faq-image-side {
+        position: static; /* No sticky on mobile */
+        top: auto;
+      }
+    }
+  </style>
+
+  <div class="faq-wrapper">
+    <h2 class="faq-title" style="font-size: 35px;">Frequently Asked Questions</h2>
+
+    <div class="faq-grid">
+      <!-- Left column - Questions & Answers -->
+      <div class="faq-content">
+        <div class="faq-item">
+          <h4 class="faq-question">1. How far in advance do I need to book to guarantee same-day delivery?</h4>
+          <div class="faq-answer">
+            Same-day delivery is available in most service areas when you book before late morning. For the best chance at a specific delivery window, earlier in the day is always better. Next-day delivery is available for bookings made at any point, and we'll confirm your window at the time of booking.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <h4 class="faq-question">2. How is the container placed on my property and does the driver need access instructions?</h4>
+          <div class="faq-answer">
+            Our drivers assess placement on arrival and position the container to maximize loading access while minimizing disruption to your driveway, landscaping, or access points. If you have specific placement requirements — proximity to a garage, clearance from a fence line, or distance from a doorway — let us know when you book and we'll communicate that directly to the driver before delivery.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <h4 class="faq-question">3. What if my project generates more waste than the container holds?</h4>
+          <div class="faq-answer">
+            If the container fills before your project wraps up, contact us and we'll arrange a swap — removing the full container and replacing it with an empty one. Swap pricing is straightforward and discussed upfront so there are no surprises if it becomes necessary. It's always better to call early rather than overfill the container beyond its capacity.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <h4 class="faq-question">4. Is green dumpster rental available at the same price as standard service?</h4>
+          <div class="faq-answer">
+            Green dumpster rental is priced competitively with our standard service, and in many cases the cost difference is minimal. Pricing depends on container size and the composition of the material being collected. When you call to book, let us know you're interested in environmentally responsible disposal and we'll provide a specific quote for that service alongside our standard rate so you can make an informed decision.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <h4 class="faq-question">5. How quickly can I get a dumpster delivered?</h4>
+          <div class="faq-answer">
+            In most metropolitan areas across the U.S., we can arrange delivery within 24 to 48 hours of your booking. Rural locations may require slightly more lead time, but we always strive for the fastest turnaround possible.
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center flex-nowrap pt-xl-0" style="margin-left: 100px; font-family: Verdana, Geneva, Tahoma, sans-serif">
+          <a href="tel:850-332-9639" class="btn-hover-bg btn btn-secondary text-white py-2 px-4 me-3" style="background-color: red; border: solid white; font-size:medium;">CLICK HERE TO CALL US (850) 332-9639</a>
+        </div>
+      </div>
+
+      <!-- Right column - Image (now sticky on desktop) -->
+      <div class="faq-image-side">
+        <img src="static/img/lockley.jpg" alt="Dumpster Rental Unit" />
+      </div>
+    </div>
+  </div>
+</div>
+    
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">States In USA</h2>
+        <div class="row">
+            aloomaidallfotter
+        </div>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Most popular cities we serve</h2>
+        <div class="row">
+            aloomaidallfottecity
+        </div>
+        </section>
+    </div>
